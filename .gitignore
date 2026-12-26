@@ -1,0 +1,6 @@
+PROJECT.md
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
